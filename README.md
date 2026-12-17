@@ -1,10 +1,10 @@
 # Hi, I'm Hassan Alsammak
 
-Building **reliable AI Agent infrastructure: policy guardrails, MCP tooling, deterministic evaluations, and web observability**.
+Building **reliable AI Agent infrastructure: policy guardrails, MCP tooling, deterministic evaluations, PR automation, and web observability**.
 
 ---
 
-## AI Agent Engineering Stack (Open-Source)
+## AI Agent & Developer Engineering Stack (Open-Source)
 
 ### 1. [agentgate](https://github.com/HassanAlsammak/agentgate)
 Zero-dependency Python runtime for AI agent policy guardrails, deterministic JSONL trace replay, multi-agent delegation, and CI evaluations.
@@ -22,10 +22,15 @@ Zero-dependency web observability dashboard and REST API for inspecting `agentga
 - Interactive single-page dashboard for per-agent tokens, guardrail blocks, timelines, and security alerts
 - JSON REST endpoints (`/api/analyze-trace`, `/api/analyze-scan`, `/api/demo`) and CLI analyzers
 
+### 4. [pr-sentry](https://github.com/HassanAlsammak/pr-sentry)
+Zero-dependency automated Pull Request diff reviewer and reusable GitHub Action (`action.yml`).
+- Unified git diff parser with security, SQL interpolation, and missing-test checks
+- Markdown PR review reports with optional Gemini summarization (`GEMINI_API_KEY`)
+
 ---
 
 ## Core Focus Areas
 - **Agent Safety & Policy Sandboxing**
 - **Model Context Protocol (MCP) Tooling**
 - **Deterministic Trace Replay & CI Evaluations**
-- **Agent Observability & Static Security Auditing**
+- **Automated PR Security & Code Intelligence**
